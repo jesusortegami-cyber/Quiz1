@@ -1,0 +1,53 @@
+.flexContainer{
+    display: flex;
+
+}
+.imagenFondo{
+    background-image: url("../recursos/imagenes/imagen1.webp");
+    background-position: center;
+    background-size: cover;
+    height: 800px;
+
+}
+.divIzquierdo{
+width: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+h1{
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-size: 100PX;
+    text-align: center;
+
+}
+.divDerecho{
+    width: 50%;
+    
+
+
+
+
+}
+p{
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+  
+}
+
+.divDerecho > .flexContainer > img {
+
+    width: 31%;
+    height: 150px;
+
+
+}
+.divDerecho > .flexContainer {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
